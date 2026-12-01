@@ -1,0 +1,19 @@
+.project-preview {
+  isolation: isolate;
+}
+
+.project-preview::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(
+    rgba(100, 116, 139, 0.18) 1px,
+    transparent 1px
+  );
+  background-size: 22px 22px;
+  pointer-events: none;
+}
+
+.project-preview > * {
+  z-index: 1;
+}
